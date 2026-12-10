@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudpilot-ai"
+version = "0.1.0"
+description = "Open-source AI-powered cloud infrastructure auditing platform"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "CloudPilot AI Contributors"}
+]
+keywords = ["cloud", "security", "aws", "azure", "gcp", "devops", "ai"]
+
+[tool.setuptools.packages.find]
+include = ["core*", "providers*", "integrations*", "ai*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
